@@ -1,3 +1,5 @@
+import java.util.*;
+
 // public class hello{
 //     public static void main(String [] args)
 //     {
@@ -20,30 +22,32 @@
 
 // Print prime number true or false
 
-import java.util.*;
-class hello{
-    public static void main(String[] args)
-    {
-        Scanner sc=new Scanner(System.in);
-        int num=sc.nextInt();
-        if(num<2){
-            System.out.println("Prime");
-        }
-        sc.close();
-        boolean isPrime=true;
-        for(int c=2;c*c<=num;c++){
-            if(num%c==0){
-                isPrime=false;
-                break;
-            }
-        }
-        if(isPrime){
-            System.out.println("Prime");
-        }else{
-            System.out.println("Not Prime");
-        }
-    }
-}
+
+
+// import java.util.*;
+// class hello{
+//     public static void main(String[] args)
+//     {
+//         Scanner sc=new Scanner(System.in);
+//         int num=sc.nextInt();
+//         if(num<2){
+//             System.out.println("Prime");
+//         }
+//         sc.close();
+//         boolean isPrime=true;
+//         for(int c=2;c*c<=num;c++){
+//             if(num%c==0){
+//                 isPrime=false;
+//                 break;
+//             }
+//         }
+//         if(isPrime){
+//             System.out.println("Prime");
+//         }else{
+//             System.out.println("Not Prime");
+//         }
+//     }
+// }
 
 
 
