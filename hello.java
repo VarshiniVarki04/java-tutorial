@@ -1,56 +1,49 @@
+// public class hello{
+//     public static void main(String [] args)
+//     {
+//         char[] letters={'a','b','c','a','a'};
+//         int count=findCount(letters,'a');
+//         System.out.println(count);
 
-
-public class hello{
-    public static void main(String [] args)
-    {
-        char[] letters={'a','b','c','a','a'};
-        int count=findCount(letters,'a');
-        System.out.println(count);
-
-    }
-    static int findCount(char[] letter,char searchletter)
-    {
-        int count=0;
-        for(int i=0;i<letter.length;i++)
-        {
-            if(letter[i]==searchletter)
-            count++;
-        }
-        return count;
-    }
- }
-
-
-
-
-
+//     }
+//     static int findCount(char[] letter,char searchletter)
+//     {
+//         int count=0;
+//         for(int i=0;i<letter.length;i++)
+//         {
+//             if(letter[i]==searchletter)
+//             count++;
+//         }
+//         return count;
+//     }
+//  }
 
 // Print prime number true or false
 
-// import java.util.*;
-// class hello{
-//     public static void main(String[] args)
-//     {
-//         Scanner sc=new Scanner(System.in);
-//         int num=sc.nextInt();
-//         if(num<2){
-//             System.out.println("Prime");
-//         }
-//         sc.close();
-//         boolean isPrime=true;
-//         for(int c=2;c*c<=num;c++){
-//             if(num%c==0){
-//                 isPrime=false;
-//                 break;
-//             }
-//         }
-//         if(isPrime){
-//             System.out.println("Prime");
-//         }else{
-//             System.out.println("Not Prime");
-//         }
-//     }
-// }
+import java.util.*;
+class hello{
+    public static void main(String[] args)
+    {
+        Scanner sc=new Scanner(System.in);
+        int num=sc.nextInt();
+        if(num<2){
+            System.out.println("Prime");
+        }
+        sc.close();
+        boolean isPrime=true;
+        for(int c=2;c*c<=num;c++){
+            if(num%c==0){
+                isPrime=false;
+                break;
+            }
+        }
+        if(isPrime){
+            System.out.println("Prime");
+        }else{
+            System.out.println("Not Prime");
+        }
+    }
+}
 
 
 
